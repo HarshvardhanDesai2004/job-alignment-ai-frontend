@@ -161,7 +161,7 @@ export default function JourneyJobDescription({ onAnalysisComplete }: JourneyJob
                   ) : (
                     <>
                       <Sparkles size={16} />
-                      Analyze
+                      Upload
                     </>
                   )}
                 </button>

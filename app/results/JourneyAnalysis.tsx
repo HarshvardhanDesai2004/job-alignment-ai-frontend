@@ -223,7 +223,7 @@ export default function JourneyAnalysisResults({ onAnalysisComplete }: JourneyAn
                   className={getScoreColor(result.finalScore)}
                 />
               </svg>
-              <span className={`absolute text-5xl font-bold ${getScoreColor(result.finalScore)}`}>{result.finalScore}%</span>
+              <span className={`absolute text-5xl font-bold ${getScoreColor(result.finalScore)}`}> {Math.round(result.finalScore)}%</span>
             </div>
             <p className="text-muted-foreground mt-4">
               {result.finalScore >= 80
